@@ -23,7 +23,7 @@ embarked_C = 1 if Embarked == 'C' else 0
 embarked_Q = 1 if Embarked == 'Q' else 0
 embarked_S = 1 if Embarked == 'S' else 0
 
-features = np.array([[Pclass, sex, Age, SibSp, Parch, Fare, embarked_C, embarked_Q, embarked_S]])
+features = np.array([['Pclass', 'Sex', 'Age', 'SibSp', 'Parch', 'Fare', 'Embarked']])
 
 # Predict
 if st.button("Predict Survival"):
